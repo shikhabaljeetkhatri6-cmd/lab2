@@ -1,0 +1,103 @@
+/* General Page Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: #004aad;
+    color: white;
+    padding: 15px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 40px 0;
+}
+
+/* About Section */
+.profile-img {
+    width: 200px;
+    margin-top: 20px;
+}
+
+/* Skills Table */
+.skills-table {
+    margin: 20px auto;
+    width: 60%;
+    border-collapse: collapse;
+}
+
+.skills-table th, .skills-table td {
+    border: 2px solid #004aad;
+    padding: 12px;
+}
+
+.skills-table th {
+    background: #004aad;
+    color: white;
+}
+
+/* Project Cards */
+.project-card {
+    width: 50%;
+    margin: 15px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Contact Form */
+.contact-form {
+    width: 60%;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0 20px 0;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    background: #004aad;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Back to Top Button */
+.top-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #004aad;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
